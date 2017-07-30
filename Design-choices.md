@@ -30,3 +30,14 @@ Because practically packet loss is bursty, not perfect random.
 #### Why the concept prototype consists of two sub-layers?
 Separation of the minimal-state lower-level service (LLS) and the dynamic link library (DLL) is for sake of virtualization/cloud computing - design of FSP LLS host to FSP DLL virtual machine protocol.
 
+#### Why not take URI as the Upper Layer Identifier?
+URI might be too long to be hold in a UDP packet or IPv6 packet. As clarified in [RFC2181](https://www.rfc-editor.org/rfc/rfc2181.txt) a full domain name is limited to 255 octets (including the separators). As an identifier should be easy to remember by human beings a shorter domain name works better than URI.
+
+#### Why the ICC field is only 64-bit?
+As recommended in Appendix C in [GCM](http://dx.doi.org/10.6028/NIST.SP.800-38D), for 64-bit tag in GCM, if maximum combined length of the ciphertext and AAD is 2^^15 octets in a single packet, maximum invocations of the authenticated decryption function could reach 2^^32.
+
+A jumbo FSP packet could exceed 2^^15 octets but is nevertheless less than 2^^16 octets and the key life could be limited to less than 2^^30 invocations. In most scenarios size an FSP packet is far less than 2^^15 while the key life is limited to 2^^32 invocations. So it fulfills the constraint recommended in [GCM](http://dx.doi.org/10.6028/NIST.SP.800-38D).
+
+#### Why simplify establishment of session key
+Not meant to re-invent the wheel. Not meant to be an extension of IKEv2.
+
