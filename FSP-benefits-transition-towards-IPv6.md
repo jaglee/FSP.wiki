@@ -6,6 +6,14 @@ One FSP connection MAY associate with up to 4 lower layer addresses. Besides the
 
 There are some interesting points to integrated FSP with IPv6.
 
+Ubiquitous data encryption and/or authentication support.
+
+### Advantages over Bump-in-the-API, Bump-in-the-Stack
++ Separation of identify and address locator
++ Security
++ FSP is optimized towards IPv6
+##### Planning for Protocol Adoption and Subsequent Transitions [RFC8170](https://tools.ietf.org/html/rfc8170)
+
 ### More reasons to transit towards IPv6
 It may be argued that by implements FSP over IPv6 it provides more reasons to transit towards IPv6:
 
