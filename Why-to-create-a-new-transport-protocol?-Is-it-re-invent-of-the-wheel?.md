@@ -1,4 +1,10 @@
-Semantic overloading of Internet Protocol addresses as part of transport layer identifier in [TCP](https://www.rfc-editor.org/rfc/rfc793.txt) or [SCTP](https://www.rfc-editor.org/rfc/rfc4960.txt) has greatly complicated some problem such as transition towards IPv6.
+FSP means to solve issues caused by semantic overloading of Internet Protocol addresses as part of transport layer identifier.
+
+Semantic overloading of Internet Protocol addresses as part of transport layer identifier in [TCP](https://www.rfc-editor.org/rfc/rfc793.txt) or [SCTP](https://www.rfc-editor.org/rfc/rfc4960.txt) has greatly complicated problems such as 
+- mobility support
+- multi-home
+- multi-path transport
+- transition towards IPv6
 
 FSP is a connection-oriented transport layer protocol that provides mobility, multihoming and multipath support from the start. It is an architectural, maybe somewhat philosophical derivation from the Transport Control Protocol.
 
